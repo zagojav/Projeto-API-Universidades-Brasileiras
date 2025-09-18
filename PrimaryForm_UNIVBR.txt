@@ -1,0 +1,2298 @@
+[
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unochapeco.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://unochapeco.edu.br"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Comunitária da Região de Chapecó - Unochapecó"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "sempreceub.com",
+      "uniceub.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://www.uniceub.br"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário de Brasília, UNICEUB"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "baraodemaua.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.baraodemaua.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário Barao de Maua"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "brazcubas.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.brazcubas.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Braz Cubas"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "candidomendes.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.candidomendes.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Candido Mendes"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "castelobranco.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.castelobranco.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Castelo Branco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "claretiano.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.claretiano.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário Claretiano"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "creupi.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.creupi.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Regional Universitário de Espiríto Santo do Pinhal"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "emescam.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.emescam.br/"
+    ],
+    "country": "Brazil",
+    "name": "EMESCAM - Escola Superior de Ciências da Santa Casa de Misericórdia de Vitória"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "epm.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.epm.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de São Paulo"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "estacio.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.estacio.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estácio de Sá"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "faap.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.faap.br/"
+    ],
+    "country": "Brazil",
+    "name": "FAAP - Fundação Armando Alvares Penteado"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "faculdadescuritiba.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.faculdadescuritiba.br/"
+    ],
+    "country": "Brazil",
+    "name": "Faculdades Integradas Curitiba"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "fae.edu"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.fae.edu/"
+    ],
+    "country": "Brazil",
+    "name": "FAE Business School - Faculdade de Administração e Economia"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "feituverava.com.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.feituverava.com.br/"
+    ],
+    "country": "Brazil",
+    "name": "Fundação Educacional de Ituverava"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "fic.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.fic.br/"
+    ],
+    "country": "Brazil",
+    "name": "Faculdade Integradas do Ceará"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "fua.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.fua.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Amazonas"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "furb.rct-sc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.furb.rct-sc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Regional de Blumenau"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "furg.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.furg.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Rio Grande"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "impa.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.impa.br/"
+    ],
+    "country": "Brazil",
+    "name": "Instituto Nacional de Matemática Pura e Aplicada - IMPA"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ime.eb.mil.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ime.eb.mil.br"
+    ],
+    "country": "Brazil",
+    "name": "Instituto Militar de Engenharia"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ita.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ita.br/"
+    ],
+    "country": "Brazil",
+    "name": "Instituto Tecnológico de Aeronáutica"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "insper.edu.br"
+    ],
+    "state-province": "SP",
+    "web_pages": [
+      "https://www.insper.edu.br"
+    ],
+    "country": "Brazil",
+    "name": "Insper Instituto de Ensino e Pesquisa"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "italo.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.italo.br/"
+    ],
+    "country": "Brazil",
+    "name": "Faculdade Italo Brasileira"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "mackenzie.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.mackenzie.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Mackenzie"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "maua.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.maua.br/"
+    ],
+    "country": "Brazil",
+    "name": "Instituto Mauá de Tecnologia"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "newtonpaiva.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.newtonpaiva.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário Newton Paiva"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "pop-to.rnp.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.pop-to.rnp.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Tocantins"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "puccamp.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.puccamp.br/"
+    ],
+    "country": "Brazil",
+    "name": "Pontifícia Universidade Católica de Campinas"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "pucminas.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.pucminas.br/"
+    ],
+    "country": "Brazil",
+    "name": "Pontifícia Universidade Católica de Minas Gerais"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "pucpr.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.pucpr.br/"
+    ],
+    "country": "Brazil",
+    "name": "Pontificia Universidade Católica do Paraná"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "puc-rio.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.puc-rio.br/"
+    ],
+    "country": "Brazil",
+    "name": "Pontifícia Universidade Católica do Rio de Janeiro"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "pucrs.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.pucrs.br/"
+    ],
+    "country": "Brazil",
+    "name": "Pontifícia Universidade Católica do Rio Grande do Sul"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "pucsp.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.pucsp.br/"
+    ],
+    "country": "Brazil",
+    "name": "Pontifícia Universidade Católica de São Paulo"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "saojudas.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.saojudas.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade São Judas Tadeu"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "smarcos.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.smarcos.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade São Marcos"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "sp.senac.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.sp.senac.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário Senac"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "stcecilia.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.stcecilia.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Santa Cecília dos Bandeirantes"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "technet.com.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.technet.com.br/vestibular/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Roraima"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "toledo.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.toledo.br/"
+    ],
+    "country": "Brazil",
+    "name": "Faculdades Integradas Toledo"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ucb.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ucb.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Católica de Brasília"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ucg.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ucg.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Católica de Goiás"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ucp.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ucp.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Católica de Petrópolis"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ucpel.tche.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ucpel.tche.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Católica de Pelotas"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ucsal.br",
+      "ucsal.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ucsal.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Católica de Salvador"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ucs.tche.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ucs.tche.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Caxias do Sul"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "udesc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.udesc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Estado de Santa Catarina"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uece.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uece.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual do Ceará"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uefs.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uefs.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual de Feira de Santana"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uel.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uel.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual de Londrina"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uema.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uema.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual do Maranhão"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uem.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uem.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual de Maringá"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uenf.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uenf.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual do Norte Fluminense"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uepb.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uepb.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual da Paraíba"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uepg.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uepg.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual de Ponta Grossa"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uerj.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uerj.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Estado do Rio de Janeiro"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uern.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uern.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Estado do Rio Grande do Norte"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uesb.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uesb.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual Sudoeste da Bahia"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uesc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uesc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual de Santa Cruz"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uespi.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uespi.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual do Piauí"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufabc.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufabc.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do ABC"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufac.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufac.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Acre"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufal.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufal.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Alagoas"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufba.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufba.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal da Bahia"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Ceará"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufcg.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufcg.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Campina Grande"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufes.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufes.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Espírito Santo"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uff.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uff.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal Fluminense"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufg.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufg.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Goiás"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufgd.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufgd.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal da Grande Dourados"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufjf.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufjf.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Juiz de Fora"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufla.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufla.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Lavras"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufma.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufma.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Maranhão"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufmg.br",
+      "dcc.ufmg.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufmg.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Minas Gerais"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufvjm.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufvjm.edu.br"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal dos Vales do Jequitinhonha e Mucuri"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unifei.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://unifei.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Itajubá"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufsj.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://www.ufsj.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de São João del-Rei"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uftm.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uftm.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Triângulo Mineiro"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufms.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufms.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Mato Grosso do Sul"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufmt.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufmt.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Mato Grosso"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufop.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufop.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Ouro Preto"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufpa.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufpa.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Pará"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufpb.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufpb.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal da Paraíba"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufpe.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufpe.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Pernambuco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufpel.tche.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufpel.tche.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Pelotas"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufpi.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufpi.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Piauí"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufpr.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufpr.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Paraná"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufrgs.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufrgs.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Rio Grande do Sul"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufrj.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufrj.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Rio de Janeiro"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufrn.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufrn.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Rio Grande do Norte"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufrpe.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufrpe.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal Rural de Pernambuco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufrrj.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufrrj.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal Rural do Rio de Janeiro"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufs.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufs.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Sergipe"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufscar.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufscar.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de São Carlos"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufsc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufsc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Santa Catarina"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufsm.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufsm.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Santa Maria"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Uberlândia"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufv.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ufv.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Viçosa"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ugf.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ugf.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Gama Filho"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ulbra.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ulbra.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Luterana do Brasil"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "umc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.umc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Mogi das Cruzes"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unaerp.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unaerp.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Ribeirão Preto"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unama.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unama.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade da Amazônia"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unb.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unb.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Brasília"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uneb.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uneb.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Estado da Bahia"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unesc.rct-sc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unesc.rct-sc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Extremo Sul Catarinense"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unesp.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unesp.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual Paulista"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ung.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.ung.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Guarulhos"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uniara.edu.br",
+      "uniara.com.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uniara.com.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário de Araraquara"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uniban.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uniban.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Bandeirante de São Paulo"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unib.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unib.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Ibirapuera"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unibosco.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unibosco.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Católica Dom Bosco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unibrasil.com.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unibrasil.com.br/"
+    ],
+    "country": "Brazil",
+    "name": "Faculdades Integradas do Brasil - UNIBRASIL"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unicamp.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unicamp.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual de Campinas"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unicap.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unicap.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Católica de Pernambuco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unicastelo.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unicastelo.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Camilo Castelo Branco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unicid.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unicid.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Cidade de São Paulo"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unicruz.tche.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unicruz.tche.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Cruz Alta"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unicsul.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unicsul.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Cruzeiro do Sul"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unidavi.rct-sc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unidavi.rct-sc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade para o Desenvolvimento do Alto Vale do Itajaí"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unifacs.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unifacs.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Salvador"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unifap.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unifap.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Amapá"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unifenas.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unifenas.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Alfenas"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unifeso.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unifeso.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário Serra dos Órgãos"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unifor.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unifor.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Fortaleza"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unifran.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unifran.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Franca"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unig.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unig.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Nova Iguaçu"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unigranrio.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unigranrio.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Grande Rio"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unijui.tche.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unijui.tche.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Regional do Noroeste do Estado do Rio Grande do Sul"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unimar.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unimar.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Marília"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unimep.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unimep.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Metodista de Piracicaba"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unimes.com.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unimes.com.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Metropolitana de Santos"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unimonte.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unimonte.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário Monte Serrat"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unimontes.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unimontes.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual de Montes Claros"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unioeste.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unioeste.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual do Oeste do Paraná"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unipe.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unipe.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário de João Pessoa"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unipli.com.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unipli.com.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário Plinio Leite"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unip-objetivo.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unip-objetivo.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Paulista"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unir.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unir.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal de Rondônia"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unirio.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unirio.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Rio de Janeiro"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unisa.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unisa.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Santo Amaro"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unisantos.com.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unisantos.com.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Católica de Santos"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unisc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unisc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Santa Cruz do Sul"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unisinos.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unisinos.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Vale do Rio dos Sinos"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unisul.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unisul.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Sul de Santa Catarina"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unitau.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unitau.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Taubaté"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unit.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unit.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Tiradentes"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uniube.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uniube.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Uberaba"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "univale.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.univale.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Vale do Rio Doce"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "univali.rct-sc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.univali.rct-sc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Vale do Itajaí"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "univap.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.univap.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Vale do Paraiba"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "univasf.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.univasf.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Federal do Vale do São Francisco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "universo.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.universo.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Salgado de Oliveira"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unoesc.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unoesc.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Oeste de Santa Catarina"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unoeste.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unoeste.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Oeste Paulista"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unp.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.unp.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Potiguar"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "upe.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.upe.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Pernambuco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "upf.tche.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.upf.tche.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Passo Fundo"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "upis.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.upis.br/"
+    ],
+    "country": "Brazil",
+    "name": "Faculdades Integradas UPIS"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "urca.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.urca.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Regional do Cariri"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "urcamp.tche.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.urcamp.tche.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade da Região da Campanha"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uri.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uri.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Regional Integrada do Alto Uruguai e das Missões"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "usc.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.usc.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Sagrado Coração"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "usf.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.usf.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade São Francisco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "usp.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.usp.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de São Paulo"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "usu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.usu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Santa Úrsula"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uva.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uva.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Veiga de Almeida"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uvanet.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://www.uvanet.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual do Vale do Acaraú"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "web.prover.com.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "http://web.prover.com.br/fui/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade de Itaúna"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "utfpr.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://www.utfpr.edu.br/"
+    ],
+    "name": "Universidade Tecnológica Federal do Paraná",
+    "country": "Brazil"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "infnet.edu.br",
+      "al.infnet.edu.br",
+      "prof.infnet.edu.br"
+    ],
+    "state-province": "Rio de Janeiro",
+    "web_pages": [
+      "https://www.infnet.edu.br/infnet/",
+      "https://ecdd.infnet.edu.br/",
+      "https://www.infnet.edu.br/esti/",
+      "https://negocios.infnet.edu.br/",
+      "https://bootcamp.infnet.edu.br/",
+      "https://training.infnet.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Instituto Infnet"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "fatecie.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://unifatecie.edu.br/",
+      "https://ead.unifatecie.edu.br/",
+      "https://fatecie.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário UniFatecie"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "ufn.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://www.ufn.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Franciscana"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "faculdadedombosco.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://faculdadedombosco.edu.br"
+    ],
+    "country": "Brazil",
+    "name": "Faculdade Dom Bosco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uninove.br",
+      "uni9.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://uninove.br"
+    ],
+    "country": "Brazil",
+    "name": "UNINOVE"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "upe.poli.br",
+      "ecomp.poli.br",
+      "poli.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://upe.poli.br"
+    ],
+    "country": "Brazil",
+    "name": "Polytechnic University of Pernambuco"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "aluno.cruzeirodosul.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://cruzeirodosul.edu.br"
+    ],
+    "country": "Brazil",
+    "name": "Cruzeiro do Sul University"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "aluno.ifsp.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://ifsp.edu.br"
+    ],
+    "country": "Brazil",
+    "name": "Federal Institute of Education"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "univesp.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://univesp.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Virtual do Estado de São Paulo"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "uenp.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://uenp.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Estadual do Norte do Parana"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "inteli.edu.br"
+    ],
+    "state-province": null,
+    "web_pages": [
+      "https://www.inteli.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Inteli"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "univap.br"
+    ],
+    "state-province": "São José dos Campos",
+    "web_pages": [
+      "https://www.univap.br/univap/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade do Vale do Paraíba – Univap"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "anhembi.br"
+    ],
+    "state-province": "São Paulo",
+    "web_pages": [
+      "https://portal.anhembi.br/"
+    ],
+    "country": "Brazil",
+    "name": "Universidade Anhembi Morumbi - UAM"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "inpg.edu.br"
+    ],
+    "state-province": "São Paulo",
+    "web_pages": [
+      "https://www.inpg.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Faculdade Do Instituto Nacional De Pós-Graduação - Faculdade INPG"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "unigoias.com.br"
+    ],
+    "state-province": "Goiânia",
+    "web_pages": [
+      "https://unigoias.com.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário De Goiás - UNIGOIÁS"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "fecap.br"
+    ],
+    "state-province": "São Paulo",
+    "web_pages": [
+      "https://www.fecap.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário Álvares Penteado - FECAP"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "facens.br"
+    ],
+    "state-province": "São Paulo",
+    "web_pages": [
+      "https://facens.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário Facens - UniFACENS"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "toledoprudente.edu.br"
+    ],
+    "state-province": "Presidente Prudente",
+    "web_pages": [
+      "https://toledoprudente.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Centro Universitário Antônio Eufrásio de Toledo de Presidente Prudente - TOLEDO PRUDENTE"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "impacta.edu.br"
+    ],
+    "state-province": "São Paulo",
+    "web_pages": [
+      "https://www.impacta.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Faculdade Impacta - IMPACTA"
+  },
+  {
+    "alpha_two_code": "BR",
+    "domains": [
+      "inteli.edu.br"
+    ],
+    "state-province": "São Paulo",
+    "web_pages": [
+      "https://www.inteli.edu.br/"
+    ],
+    "country": "Brazil",
+    "name": "Instituto de Tecnologia e Liderança - Inteli"
+  }
+]
